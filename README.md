@@ -161,7 +161,7 @@ These come various open source startpages, LinkedIn posts, the legendary (Stay S
 
 ## 🚨 On-Chain Risk & Scam Detection
 - **Contract/Token Risk Scanners:**  
-  [Bubblemaps](https://bubblemaps.io/) · [TokenSniffer](https://tokensniffer.com/) · [GoPlus Security](https://gopluslabs.io/) · [Webacy](https://webacy.com/) · [CertiK Skynet](https://skynet.certik.com/) · [Forta](https://forta.org/)  
+  [Bubblemaps](https://bubblemaps.io/) · [TokenSniffer](https://tokensniffer.com/) · [GoPlus Security](https://gopluslabs.io/) · [Webacy](https://webacy.com/) · [CertiK Skynet](https://skynet.certik.com/) · [Forta](https://forta.org/) · [AutoCat](https://autocatsol.com/)  
 
 - **Hack & Incident Databases:**  
   [Rekt.news](https://rekt.news/) · [DeFiLlama Hacks](https://defillama.com/hacks) · [SlowMist Hacked](https://hacked.slowmist.io/) · [Immunefi Explore](https://www.immunefi.com/explore)
